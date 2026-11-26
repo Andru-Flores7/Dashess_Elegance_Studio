@@ -43,7 +43,7 @@ const ServiceCard = ({
             </span>
           </div>
         ) : (
-          <div className="service-card-image">
+          <div className="service-card-image-placeholder">
             Sin imagen
           </div>
         )}

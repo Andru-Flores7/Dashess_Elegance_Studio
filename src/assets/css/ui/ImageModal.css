@@ -150,11 +150,17 @@
 .service-card-image-wrapper {
   position: relative;
   width: 100%;
+  height: 220px; /* Misma altura fija para todas las imágenes */
   display: flex;
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  overflow: hidden;
+  overflow: hidden; /* Mantiene el zoom contenido dentro del marco */
+  background: #f3e8ff;
+}
+
+.service-card-image-wrapper:hover .service-card-image {
+  transform: scale(1.22); /* Leve realce dinámico al pasar el cursor o pulsar */
 }
 
 .service-card-zoom-badge {
