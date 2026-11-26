@@ -35,7 +35,7 @@
   display: block;
   object-fit: cover;
   object-position: center;
-  transform: scale(1.15); /* Zoom por defecto en la tarjeta */
+  transform: scale(1.12); /* Zoom por defecto en la tarjeta */
   transition: transform 0.4s ease;
 }
 
