@@ -1,0 +1,184 @@
+/* Overlay del modal */
+.image-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(10, 8, 15, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  touch-action: none;
+  animation: fadeInModal 0.25s ease-out forwards;
+}
+
+@keyframes fadeInModal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Header superior con botón de cerrar */
+.image-modal-header {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+.image-modal-title {
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 80%;
+}
+
+/* Botones flotantes / controles */
+.image-modal-btn {
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.image-modal-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.05);
+}
+
+.image-modal-btn:active {
+  transform: scale(0.95);
+}
+
+.image-modal-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.close-btn {
+  background: rgba(255, 255, 255, 0.25);
+  font-size: 1.1rem;
+}
+
+/* Visor central */
+.image-modal-viewport {
+  width: 100%;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  touch-action: none;
+  user-select: none;
+}
+
+.image-modal-img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  transform-origin: center center;
+  transition: transform 0.08s ease-out;
+  will-change: transform;
+}
+
+/* Barra de controles */
+.image-modal-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 8px 16px;
+  border-radius: 30px;
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.image-modal-scale-indicator {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  min-width: 45px;
+  text-align: center;
+}
+
+.reset-btn {
+  width: 38px;
+  height: 38px;
+  font-size: 1rem;
+}
+
+/* Indicación de uso en móvil */
+.image-modal-hint {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+  margin-top: 6px;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+/* Indicador y efecto en la card de servicio */
+.service-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.service-card-zoom-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 14px;
+  background: rgba(40, 20, 60, 0.7);
+  color: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s, transform 0.2s;
+  pointer-events: none;
+}
+
+.service-card-image-wrapper:hover .service-card-zoom-badge {
+  background: rgba(157, 122, 210, 0.9);
+  transform: scale(1.05);
+}
+
+.service-card-image-wrapper:active .service-card-image {
+  transform: scale(0.98);
+}
