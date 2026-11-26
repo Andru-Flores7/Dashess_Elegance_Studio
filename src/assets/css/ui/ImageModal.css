@@ -150,7 +150,7 @@
 .service-card-image-wrapper {
   position: relative;
   width: 100%;
-  height: 220px; /* Misma altura fija para todas las imágenes */
+  height: 310px; /* Misma altura fija para todas las imágenes */
   display: flex;
   justify-content: center;
   align-items: center;
